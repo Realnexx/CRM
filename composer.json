@@ -1,0 +1,19 @@
+{
+    "name": "reyal/crm",
+    "description": "Enterprise CRM + CMS + Client Management System",
+    "type": "project",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Antigravity",
+            "email": "antigravity@gemini.ai"
+        }
+    ]
+}

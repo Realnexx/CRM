@@ -1,0 +1,102 @@
+/* DataTables Premium & Midnight Kairo Styling */
+.dataTables_wrapper .dataTables_length {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.dataTables_wrapper .dataTables_length select {
+    width: 75px !important;
+    height: 36px !important;
+    border-radius: 10px !important;
+    border: 1px solid #E2E8F0 !important;
+    padding: 0 28px 0 12px !important;
+    margin: 0 8px !important;
+    cursor: pointer !important;
+    outline: none !important;
+    display: inline-block !important;
+    vertical-align: middle !important;
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    background: #F8FAFC url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2003/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%2364748B' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") no-repeat right 10px center/14px 14px !important;
+}
+.dataTables_wrapper .dataTables_length select:focus {
+    border-color: #0EA5E9 !important;
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1) !important;
+    background-color: #fff !important;
+}
+.dataTables_wrapper .dataTables_filter {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.dataTables_wrapper .dataTables_filter input {
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    padding: 8px 16px;
+    margin-left: 12px;
+    font-size: 0.85rem;
+    background-color: #F8FAFC;
+    transition: all 0.2s;
+    width: 250px;
+    outline: none;
+}
+.dataTables_wrapper .dataTables_filter input:focus {
+    border-color: #0EA5E9;
+    box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.1);
+    background: #fff;
+    width: 280px;
+}
+.dataTables_wrapper .dataTables_info {
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: #94A3B8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding-top: 5px;
+}
+.dataTables_wrapper .dataTables_paginate {
+    margin-top: 0;
+}
+.dataTables_wrapper .pagination .page-item .page-link {
+    border: none;
+    padding: 8px 16px;
+    margin: 0 2px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #64748B;
+    transition: all 0.2s;
+    background: transparent;
+}
+.dataTables_wrapper .pagination .page-item.active .page-link {
+    background: #0EA5E9;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+.dataTables_wrapper .pagination .page-item:not(.active):hover .page-link {
+    background: #F1F5F9;
+    color: #0EA5E9;
+}
+
+/* Table Specific Adjustments */
+.custom-table thead th {
+    background: #F8FAFC;
+    padding: 1.1rem 1rem;
+    color: #94A3B8;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+}
+.custom-table tbody tr {
+    transition: all 0.2s;
+    border-color: #F1F5F9;
+}
+.custom-table tbody tr:hover {
+    background: #F8FAFC;
+}

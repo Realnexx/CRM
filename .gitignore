@@ -1,0 +1,11 @@
+/vendor/
+/.env
+/config/database.php
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+/node_modules/
+/public/uploads/*
+!/public/uploads/.gitkeep
